@@ -1,5 +1,5 @@
 import React from "react";
-import newsletter from "../assets/newsletter.png";
+import newsletter from "../assets/newsletter.webp";
 
 const Newsletter = () => {
   return (

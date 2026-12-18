@@ -8,7 +8,12 @@ const Footer = () => {
       <footer className="px-6 md:px-16 lg:px-24 xl:px-32 bg-gray-500/10">
         <div className="flex flex-col md:flex-row items-start justify-between gap-10 py-10 border-b border-gray-500/30 text-gray-500">
           <div>
-            <img className="w-50" src={logo} alt="dummyLogoColored" />
+            <img
+              className="w-50"
+              src={logo}
+              alt="dummyLogoColored"
+              loading="eager"
+            />
             <p className="max-w-102.5 mt-6 text-sm">
               Furniture and spaces designed for calm, comfort, and everyday
               living.Thoughtful furniture for slower spaces. Designed with

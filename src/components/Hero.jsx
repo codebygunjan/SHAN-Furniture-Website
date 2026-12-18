@@ -1,5 +1,5 @@
 import { useRef } from "react";
-import hero1 from "../assets/heroSection/hero1.png";
+import hero1 from "../assets/heroSection/hero1.webp";
 import gsap from "gsap";
 
 const Hero = ({ curatedRef }) => {
@@ -8,6 +8,8 @@ const Hero = ({ curatedRef }) => {
   return (
     <div className="overflow-hidden flex">
       <img
+        loading="eager"
+        fetchPriority="high"
         ref={heroImgRef}
         src={hero1}
         onLoad={() => {

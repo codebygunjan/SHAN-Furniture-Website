@@ -85,7 +85,7 @@ const Spaces = () => {
                 <img
                   className="h-70 w-full object-cover rounded-lg shadow-2xl border border-white"
                   src={photoData.urls.regular}
-                  loading="lazy"
+                  loading="eager"
                 />
               </div>
             </div>

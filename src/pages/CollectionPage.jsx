@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { featuredFurniture } from "../assets/featuredFurniture";
-import collection from "../assets/collection.png";
+import collection from "../assets/collection.webp";
 import { Heart, ShoppingCart } from "lucide-react";
 
 const CollectionPage = () => {
@@ -275,6 +275,7 @@ const CollectionPage = () => {
               >
                 <div className="relative">
                   <img
+                    loading="eager"
                     className="sm:h-55 h-45 w-full object-cover bg-center"
                     src={card.image}
                     alt=""

@@ -40,7 +40,11 @@ const CartPage = () => {
               className="bg-gray-50 flex sm:flex-row flex-col sm:gap-10 p-3 md:mx-10 mx-5 rounded"
             >
               <div className="h-57 md:w-65">
-                <img src={card.image} className="h-full w-full object-cover" />
+                <img
+                  src={card.image}
+                  loading="eager"
+                  className="h-full w-full object-cover"
+                />
               </div>
               <div className="mt-5">
                 <h1 className="text-2xl text-gray-800 font-medium">

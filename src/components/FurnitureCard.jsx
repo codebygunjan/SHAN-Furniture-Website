@@ -6,6 +6,7 @@ const FurnitureCard = ({ furniture }) => {
       {/* image div */}
       <div>
         <img
+          loading="eager"
           className="h-55 lg:w-80 xl:w-90 xl:h-62 w-85 md:w-65 md:h-57 object-cover bg-center rounded-t-3xl"
           src={furniture.image}
           alt=""

@@ -92,6 +92,7 @@ const Materials = () => {
           return (
             <div key={materialData.id} className=" rounded-lg bg-gray-200">
               <img
+                loading="eager"
                 src={materialData.urls.regular}
                 className="h-50 w-full object-cover shadow-xl border border-white"
               />

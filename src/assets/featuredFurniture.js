@@ -1,18 +1,18 @@
-import chairImage from "./featuredFurnitureImages/chairImage.png";
-import diningTableImage from "./featuredFurnitureImages/diningTableImage.png";
-import sofaImage from "./featuredFurnitureImages/sofaImage.png";
-import sideTableImage from "./featuredFurnitureImages/sideTableImage.png";
-import accentChairImage from "./featuredFurnitureImages/accentChairImage.png";
-import bedsideTableImage from "./featuredFurnitureImages/bedsideTableImage.png";
-import bookshelfImage from "./featuredFurnitureImages/bookshelfImage.png";
-import floorLampImage from "./featuredFurnitureImages/floorLampImage.png";
-import ardenTable from "./featuredFurnitureImages/ardenTable.png";
-import vaseTableImage from "./featuredFurnitureImages/vaseTableImage.png";
-import wardrobeImage from "./featuredFurnitureImages/wardrobeImage.png";
-import mediaConsoleImage from "./featuredFurnitureImages/mediaConsoleImage.png";
-import auroraWardrobeImage from "./featuredFurnitureImages/auroraWardrobeImage.png";
-import nordicShelfImage from "./featuredFurnitureImages/nordicShelfImage.png";
-import Console from "./featuredFurnitureImages/Console.png";
+import chairImage from "./featuredFurnitureImages/chairImage.webp";
+import diningTableImage from "./featuredFurnitureImages/diningTableImage.webp";
+import sofaImage from "./featuredFurnitureImages/sofaImage.webp";
+import sideTableImage from "./featuredFurnitureImages/sideTableImage.webp";
+import accentChairImage from "./featuredFurnitureImages/accentChairImage.webp";
+import bedsideTableImage from "./featuredFurnitureImages/bedsideTableImage.webp";
+import bookshelfImage from "./featuredFurnitureImages/bookshelfImage.webp";
+import floorLampImage from "./featuredFurnitureImages/floorLampImage.webp";
+import ardenTable from "./featuredFurnitureImages/ardenTable.webp";
+import vaseTableImage from "./featuredFurnitureImages/vaseTableImage.webp";
+import wardrobeImage from "./featuredFurnitureImages/wardrobeImage.webp";
+import mediaConsoleImage from "./featuredFurnitureImages/mediaConsoleImage.webp";
+import auroraWardrobeImage from "./featuredFurnitureImages/auroraWardrobeImage.webp";
+import nordicShelfImage from "./featuredFurnitureImages/nordicShelfImage.webp";
+import Console from "./featuredFurnitureImages/Console.webp";
 
 export const featuredFurniture = [
   {

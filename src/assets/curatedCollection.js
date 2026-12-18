@@ -1,7 +1,7 @@
-import dining from "./curatedCollection/dining.png";
-import bedroom from "./curatedCollection/bedroom.png";
-import workSpace from "./curatedCollection/workSpace.png";
-import familyTime from "./curatedCollection/familyTime.png";
+import dining from "./curatedCollection/dining.webp";
+import bedroom from "./curatedCollection/bedroom.webp";
+import workSpace from "./curatedCollection/workSpace.webp";
+import familyTime from "./curatedCollection/familyTime.webp";
 
 export const curatedCollections = [
   {

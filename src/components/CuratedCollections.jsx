@@ -17,6 +17,7 @@ const CuratedCollections = () => {
               <>
                 <div key={collection.id} className="shrink-0">
                   <img
+                    loading="eager"
                     className="md:h-70 lg:w-120 h-55 w-80 rounded-t-4xl object-cover bg-center shadow-md rounded-b-lg "
                     src={collection.img}
                   />

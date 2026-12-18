@@ -6,6 +6,7 @@ const TestimonialCard = ({ testimonial }) => {
     <div className="border-gray-300 shrink-0 rounded-md bg-gray-200/30 md:w-100 w-80 md:p-4 p-2 flex flex-col gap-3 m-3 border">
       <div className="flex items-center gap-2">
         <img
+          loading="eager"
           className="md:h-15 md:w-15 h-10 w-10 rounded-full object-cover bg-center"
           src={testimonial.image}
         />

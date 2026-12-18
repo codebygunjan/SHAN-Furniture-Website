@@ -32,7 +32,12 @@ const Navbar = () => {
     >
       {/* Logo */}
       <Link to="/">
-        <img src={logo} alt="shan logo" className="w-49 h-auto" />
+        <img
+          loading="eager"
+          src={logo}
+          alt="shan logo"
+          className="w-49 h-auto"
+        />
       </Link>
 
       {/* Desktop Nav */}

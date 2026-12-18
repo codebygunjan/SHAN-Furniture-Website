@@ -1,9 +1,9 @@
-import customer1 from "./testimonialsImg/customer1.png";
-import customer2 from "./testimonialsImg/customer2.png";
-import customer3 from "./testimonialsImg/customer3.png";
-import customer4 from "./testimonialsImg/customer4.png";
-import customer5 from "./testimonialsImg/customer5.png";
-import customer6 from "./testimonialsImg/customer6.png";
+import customer1 from "./testimonialsImg/customer1.webp";
+import customer2 from "./testimonialsImg/customer2.webp";
+import customer3 from "./testimonialsImg/customer3.webp";
+import customer4 from "./testimonialsImg/customer4.webp";
+import customer5 from "./testimonialsImg/customer5.webp";
+import customer6 from "./testimonialsImg/customer6.webp";
 
 export const testimonialData = [
   {

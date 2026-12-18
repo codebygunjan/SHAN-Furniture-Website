@@ -25,6 +25,7 @@ const Wishlist = () => {
             >
               <div className="relative">
                 <img
+                  loading="eager"
                   className="h-55 w-full object-cover bg-center"
                   src={furnitureCard.image}
                   alt={furnitureCard.name}
